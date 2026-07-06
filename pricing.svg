@@ -65,45 +65,45 @@
   <!-- blaxel -->
   <text class="row provider" x="40" y="208">Blaxel</text>
   <text class="row cost fast" x="200" y="208">~$0.0088</text>
-  <text class="row" x="380" y="208">93.6 (100/100)</text>
+  <text class="row" x="380" y="208">94.0 (100/100)</text>
   <text class="row" x="580" y="208">Active CPU</text>
-  <text class="row value fast" x="740" y="208">94.6</text>
+  <text class="row value fast" x="740" y="208">94.8</text>
   <text class="row confidence-exact" x="920" y="208">exact</text>
   <line class="divider" x1="24" y1="222" x2="1176" y2="222"/>
 
   <!-- cloudflare -->
   <text class="row provider" x="40" y="252">Cloudflare</text>
   <text class="row cost fast" x="200" y="252">~$0.0252</text>
-  <text class="row" x="380" y="252">0.0 (0/100)</text>
+  <text class="row" x="380" y="252">2.5 (9/100)</text>
   <text class="row" x="580" y="252">Active CPU</text>
-  <text class="row value status" x="740" y="252">--</text>
+  <text class="row value slow" x="740" y="252">14.8</text>
   <text class="row confidence-exact" x="920" y="252">exact</text>
   <line class="divider" x1="24" y1="266" x2="1176" y2="266"/>
 
   <!-- vercel -->
   <text class="row provider" x="40" y="296">Vercel</text>
   <text class="row cost fast" x="200" y="296">~$0.0340</text>
-  <text class="row" x="380" y="296">90.5 (99/100)</text>
+  <text class="row" x="380" y="296">92.8 (100/100)</text>
   <text class="row" x="580" y="296">Active CPU</text>
-  <text class="row value fast" x="740" y="296">86.7</text>
+  <text class="row value fast" x="740" y="296">87.8</text>
   <text class="row confidence-exact" x="920" y="296">exact</text>
   <line class="divider" x1="24" y1="310" x2="1176" y2="310"/>
 
   <!-- modal -->
   <text class="row provider" x="40" y="340">Modal</text>
   <text class="row cost fast" x="200" y="340">~$0.0661</text>
-  <text class="row" x="380" y="340">90.5 (100/100)</text>
+  <text class="row" x="380" y="340">89.6 (100/100)</text>
   <text class="row" x="580" y="340">Active CPU</text>
-  <text class="row value fast" x="740" y="340">77.8</text>
+  <text class="row value fast" x="740" y="340">77.5</text>
   <text class="row confidence-exact" x="920" y="340">exact</text>
   <line class="divider" x1="24" y1="354" x2="1176" y2="354"/>
 
   <!-- codesandbox -->
   <text class="row provider" x="40" y="384">Codesandbox</text>
   <text class="row cost fast" x="200" y="384">$0.0743</text>
-  <text class="row" x="380" y="384">73.8 (100/100)</text>
+  <text class="row" x="380" y="384">0.0 (0/100)</text>
   <text class="row" x="580" y="384">Credits</text>
-  <text class="row value fast" x="740" y="384">68.1</text>
+  <text class="row value status" x="740" y="384">--</text>
   <text class="row confidence-estimated" x="920" y="384">estimated</text>
   <line class="divider" x1="24" y1="398" x2="1176" y2="398"/>
 
@@ -119,25 +119,25 @@
   <!-- hopx -->
   <text class="row provider" x="40" y="472">Hopx</text>
   <text class="row cost fast" x="200" y="472">$0.0828</text>
-  <text class="row" x="380" y="472">0.0 (0/100)</text>
+  <text class="row" x="380" y="472">74.2 (90/100)</text>
   <text class="row" x="580" y="472">Per-second</text>
-  <text class="row value status" x="740" y="472">--</text>
+  <text class="row value fast" x="740" y="472">65.9</text>
   <text class="row confidence-exact" x="920" y="472">exact</text>
   <line class="divider" x1="24" y1="486" x2="1176" y2="486"/>
 
   <!-- daytona -->
   <text class="row provider" x="40" y="516">Daytona</text>
   <text class="row cost fast" x="200" y="516">$0.0828</text>
-  <text class="row" x="380" y="516">95.5 (100/100)</text>
+  <text class="row" x="380" y="516">96.7 (100/100)</text>
   <text class="row" x="580" y="516">Per-second</text>
-  <text class="row value fast" x="740" y="516">74.8</text>
+  <text class="row value fast" x="740" y="516">75.3</text>
   <text class="row confidence-exact" x="920" y="516">exact</text>
   <line class="divider" x1="24" y1="530" x2="1176" y2="530"/>
 
   <!-- runloop -->
   <text class="row provider" x="40" y="560">Runloop</text>
   <text class="row cost slow" x="200" y="560">$0.1584</text>
-  <text class="row" x="380" y="560">93.2 (100/100)</text>
+  <text class="row" x="380" y="560">93.3 (100/100)</text>
   <text class="row" x="580" y="560">Per-second</text>
   <text class="row value medium" x="740" y="560">44.0</text>
   <text class="row confidence-exact" x="920" y="560">exact</text>
