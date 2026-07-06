@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1444" viewBox="0 0 1200 1444">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="868" viewBox="0 0 1200 868">
   <defs>
     <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#f6f8fa;stop-opacity:1" />
@@ -32,7 +32,7 @@
   </style>
 
   <!-- Background -->
-  <rect class="bg" width="1200" height="1444"/>
+  <rect class="bg" width="1200" height="868"/>
 
   <!-- Logo (black square with white C) -->
   <g transform="translate(24, 24)">
@@ -70,7 +70,7 @@
   <text class="row provider" x="80" y="208">Isorun</text>
   <text class="row median" x="280" y="208">99.2</text>
   <text class="row median fast" x="420" y="208">0.07s</text>
-  <text class="row" x="600" y="208">0.09s</text>
+  <text class="row" x="600" y="208">0.10s</text>
   <text class="row" x="780" y="208">0.10s</text>
   <text class="row status" x="960" y="208">100/100</text>
   <line class="divider" x1="24" y1="222" x2="1176" y2="222"/>
@@ -78,196 +78,97 @@
   <!-- Row 2 -->
   <text class="rank rank-2" x="40" y="252">2</text>
   <text class="row provider" x="80" y="252">Northflank</text>
-  <text class="row median" x="280" y="252">96.8</text>
-  <text class="row median fast" x="420" y="252">0.30s</text>
-  <text class="row" x="600" y="252">0.34s</text>
-  <text class="row" x="780" y="252">0.34s</text>
+  <text class="row median" x="280" y="252">97.1</text>
+  <text class="row median fast" x="420" y="252">0.27s</text>
+  <text class="row" x="600" y="252">0.30s</text>
+  <text class="row" x="780" y="252">0.31s</text>
   <text class="row status" x="960" y="252">100/100</text>
   <line class="divider" x1="24" y1="266" x2="1176" y2="266"/>
 
   <!-- Row 3 -->
   <text class="rank rank-3" x="40" y="296">3</text>
-  <text class="row provider" x="80" y="296">E2B</text>
-  <text class="row median" x="280" y="296">92.4</text>
-  <text class="row median fast" x="420" y="296">0.66s</text>
-  <text class="row" x="600" y="296">0.87s</text>
-  <text class="row" x="780" y="296">0.93s</text>
+  <text class="row provider" x="80" y="296">Beam</text>
+  <text class="row median" x="280" y="296">91.0</text>
+  <text class="row median fast" x="420" y="296">0.69s</text>
+  <text class="row" x="600" y="296">1.20s</text>
+  <text class="row" x="780" y="296">1.23s</text>
   <text class="row status" x="960" y="296">100/100</text>
   <line class="divider" x1="24" y1="310" x2="1176" y2="310"/>
 
   <!-- Row 4 -->
   <text class="rank" x="40" y="340">4</text>
-  <text class="row provider" x="80" y="340">Blaxel</text>
-  <text class="row median" x="280" y="340">89.8</text>
-  <text class="row median fast" x="420" y="340">0.95s</text>
-  <text class="row" x="600" y="340">1.12s</text>
-  <text class="row" x="780" y="340">1.14s</text>
+  <text class="row provider" x="80" y="340">Daytona</text>
+  <text class="row median" x="280" y="340">90.2</text>
+  <text class="row median fast" x="420" y="340">0.86s</text>
+  <text class="row" x="600" y="340">1.13s</text>
+  <text class="row" x="780" y="340">1.23s</text>
   <text class="row status" x="960" y="340">100/100</text>
   <line class="divider" x1="24" y1="354" x2="1176" y2="354"/>
 
   <!-- Row 5 -->
   <text class="rank" x="40" y="384">5</text>
-  <text class="row provider" x="80" y="384">Modal</text>
-  <text class="row median" x="280" y="384">89.8</text>
-  <text class="row median fast" x="420" y="384">0.95s</text>
-  <text class="row" x="600" y="384">1.11s</text>
-  <text class="row" x="780" y="384">1.14s</text>
+  <text class="row provider" x="80" y="384">Runloop</text>
+  <text class="row median" x="280" y="384">86.5</text>
+  <text class="row median medium" x="420" y="384">1.27s</text>
+  <text class="row" x="600" y="384">1.46s</text>
+  <text class="row" x="780" y="384">1.51s</text>
   <text class="row status" x="960" y="384">100/100</text>
   <line class="divider" x1="24" y1="398" x2="1176" y2="398"/>
 
   <!-- Row 6 -->
   <text class="rank" x="40" y="428">6</text>
-  <text class="row provider" x="80" y="428">Beam</text>
-  <text class="row median" x="280" y="428">89.7</text>
-  <text class="row median fast" x="420" y="428">0.67s</text>
-  <text class="row" x="600" y="428">1.54s</text>
-  <text class="row" x="780" y="428">1.61s</text>
+  <text class="row provider" x="80" y="428">Tensorlake</text>
+  <text class="row median" x="280" y="428">85.3</text>
+  <text class="row median medium" x="420" y="428">1.34s</text>
+  <text class="row" x="600" y="428">1.37s</text>
+  <text class="row" x="780" y="428">2.15s</text>
   <text class="row status" x="960" y="428">100/100</text>
   <line class="divider" x1="24" y1="442" x2="1176" y2="442"/>
 
   <!-- Row 7 -->
   <text class="rank" x="40" y="472">7</text>
-  <text class="row provider" x="80" y="472">Vercel</text>
-  <text class="row median" x="280" y="472">88.8</text>
-  <text class="row median fast" x="420" y="472">0.84s</text>
-  <text class="row" x="600" y="472">1.22s</text>
-  <text class="row" x="780" y="472">2.04s</text>
+  <text class="row provider" x="80" y="472">Archil</text>
+  <text class="row median" x="280" y="472">78.9</text>
+  <text class="row median medium" x="420" y="472">1.86s</text>
+  <text class="row" x="600" y="472">2.47s</text>
+  <text class="row" x="780" y="472">2.54s</text>
   <text class="row status" x="960" y="472">100/100</text>
   <line class="divider" x1="24" y1="486" x2="1176" y2="486"/>
 
   <!-- Row 8 -->
   <text class="rank" x="40" y="516">8</text>
-  <text class="row provider" x="80" y="516">Daytona</text>
-  <text class="row median" x="280" y="516">87.2</text>
-  <text class="row median fast" x="420" y="516">0.53s</text>
-  <text class="row" x="600" y="516">1.73s</text>
-  <text class="row" x="780" y="516">3.54s</text>
+  <text class="row provider" x="80" y="516">Declaw</text>
+  <text class="row median" x="280" y="516">13.5</text>
+  <text class="row median slow" x="420" y="516">7.75s</text>
+  <text class="row" x="600" y="516">10.18s</text>
+  <text class="row" x="780" y="516">10.24s</text>
   <text class="row status" x="960" y="516">100/100</text>
   <line class="divider" x1="24" y1="530" x2="1176" y2="530"/>
 
   <!-- Row 9 -->
   <text class="rank" x="40" y="560">9</text>
-  <text class="row provider" x="80" y="560">Createos</text>
-  <text class="row median" x="280" y="560">85.9</text>
-  <text class="row median medium" x="420" y="560">1.30s</text>
-  <text class="row" x="600" y="560">1.56s</text>
-  <text class="row" x="780" y="560">1.59s</text>
-  <text class="row status" x="960" y="560">100/100</text>
-  <line class="divider" x1="24" y1="574" x2="1176" y2="574"/>
+  <text class="row provider" x="80" y="560">Cloud-run</text>
+  <text class="row median" x="280" y="560">0.0</text>
+  <text class="row median slow" x="420" y="560">--</text>
+  <text class="row" x="600" y="560">--</text>
+  <text class="row" x="780" y="560">--</text>
+  <text class="row status" x="960" y="560">0/100</text>
 
-  <!-- Row 10 -->
-  <text class="rank" x="40" y="604">10</text>
-  <text class="row provider" x="80" y="604">Tensorlake</text>
-  <text class="row median" x="280" y="604">85.9</text>
-  <text class="row median medium" x="420" y="604">1.40s</text>
-  <text class="row" x="600" y="604">1.43s</text>
-  <text class="row" x="780" y="604">1.43s</text>
-  <text class="row status" x="960" y="604">100/100</text>
-  <line class="divider" x1="24" y1="618" x2="1176" y2="618"/>
-
-  <!-- Row 11 -->
-  <text class="rank" x="40" y="648">11</text>
-  <text class="row provider" x="80" y="648">Runloop</text>
-  <text class="row median" x="280" y="648">85.6</text>
-  <text class="row median medium" x="420" y="648">1.14s</text>
-  <text class="row" x="600" y="648">1.87s</text>
-  <text class="row" x="780" y="648">1.94s</text>
-  <text class="row status" x="960" y="648">100/100</text>
-  <line class="divider" x1="24" y1="662" x2="1176" y2="662"/>
-
-  <!-- Row 12 -->
-  <text class="rank" x="40" y="692">12</text>
-  <text class="row provider" x="80" y="692">Archil</text>
-  <text class="row median" x="280" y="692">78.2</text>
-  <text class="row median medium" x="420" y="692">1.94s</text>
-  <text class="row" x="600" y="692">2.55s</text>
-  <text class="row" x="780" y="692">2.57s</text>
-  <text class="row status" x="960" y="692">100/100</text>
-  <line class="divider" x1="24" y1="706" x2="1176" y2="706"/>
-
-  <!-- Row 13 -->
-  <text class="rank" x="40" y="736">13</text>
-  <text class="row provider" x="80" y="736">Upstash</text>
-  <text class="row median" x="280" y="736">61.5</text>
-  <text class="row median slow" x="420" y="736">2.45s</text>
-  <text class="row" x="600" y="736">5.95s</text>
-  <text class="row" x="780" y="736">5.98s</text>
-  <text class="row status" x="960" y="736">100/100</text>
-  <line class="divider" x1="24" y1="750" x2="1176" y2="750"/>
-
-  <!-- Row 14 -->
-  <text class="rank" x="40" y="780">14</text>
-  <text class="row provider" x="80" y="780">Codesandbox</text>
-  <text class="row median" x="280" y="780">17.9</text>
-  <text class="row median slow" x="420" y="780">7.53s</text>
-  <text class="row" x="600" y="780">9.13s</text>
-  <text class="row" x="780" y="780">9.39s</text>
-  <text class="row status" x="960" y="780">100/100</text>
-  <line class="divider" x1="24" y1="794" x2="1176" y2="794"/>
-
-  <!-- Row 15 -->
-  <text class="rank" x="40" y="824">15</text>
-  <text class="row provider" x="80" y="824">Declaw</text>
-  <text class="row median" x="280" y="824">10.7</text>
-  <text class="row median slow" x="420" y="824">8.22s</text>
-  <text class="row" x="600" y="824">10.14s</text>
-  <text class="row" x="780" y="824">10.25s</text>
-  <text class="row status" x="960" y="824">100/100</text>
-  <line class="divider" x1="24" y1="838" x2="1176" y2="838"/>
-
-  <!-- Row 16 -->
-  <text class="rank" x="40" y="868">16</text>
-  <text class="row provider" x="80" y="868">Cloud-run</text>
-  <text class="row median" x="280" y="868">0.0</text>
-  <text class="row median slow" x="420" y="868">13.57s</text>
-  <text class="row" x="600" y="868">14.68s</text>
-  <text class="row" x="780" y="868">15.08s</text>
-  <text class="row status" x="960" y="868">100/100</text>
-  <line class="divider" x1="24" y1="882" x2="1176" y2="882"/>
-
-  <!-- Row 17 -->
-  <text class="rank" x="40" y="912">17</text>
-  <text class="row provider" x="80" y="912">Cloudflare</text>
-  <text class="row median" x="280" y="912">0.0</text>
-  <text class="row median slow" x="420" y="912">--</text>
-  <text class="row" x="600" y="912">--</text>
-  <text class="row" x="780" y="912">--</text>
-  <text class="row status" x="960" y="912">0/100</text>
-  <line class="divider" x1="24" y1="926" x2="1176" y2="926"/>
-
-  <!-- Row 18 -->
-  <text class="rank" x="40" y="956">18</text>
-  <text class="row provider" x="80" y="956">Hopx</text>
-  <text class="row median" x="280" y="956">0.0</text>
-  <text class="row median slow" x="420" y="956">29.49s</text>
-  <text class="row" x="600" y="956">31.86s</text>
-  <text class="row" x="780" y="956">32.18s</text>
-  <text class="row status" x="960" y="956">71/100</text>
-
-  <text class="metrics-label" x="24" y="990">BURST METRICS</text>
-  <text class="metrics-row" x="34" y="1010">Isorun: 100 sandboxes | Wall clock: 0.10s | First ready: 0.06s</text>
-  <text class="metrics-row" x="34" y="1030">Northflank: 100 sandboxes | Wall clock: 1.38s | First ready: 0.23s</text>
-  <text class="metrics-row" x="34" y="1050">E2B: 100 sandboxes | Wall clock: 1.89s | First ready: 0.46s</text>
-  <text class="metrics-row" x="34" y="1070">Blaxel: 100 sandboxes | Wall clock: 1.26s | First ready: 0.60s</text>
-  <text class="metrics-row" x="34" y="1090">Modal: 100 sandboxes | Wall clock: 1.38s | First ready: 0.56s</text>
-  <text class="metrics-row" x="34" y="1110">Beam: 100 sandboxes | Wall clock: 1.65s | First ready: 0.32s</text>
-  <text class="metrics-row" x="34" y="1130">Vercel: 100 sandboxes | Wall clock: 5.31s | First ready: 0.53s</text>
-  <text class="metrics-row" x="34" y="1150">Daytona: 100 sandboxes | Wall clock: 13.21s | First ready: 0.23s</text>
-  <text class="metrics-row" x="34" y="1170">Createos: 100 sandboxes | Wall clock: 1.91s | First ready: 0.86s</text>
-  <text class="metrics-row" x="34" y="1190">Tensorlake: 100 sandboxes | Wall clock: 1.48s | First ready: 1.16s</text>
-  <text class="metrics-row" x="34" y="1210">Runloop: 100 sandboxes | Wall clock: 2.15s | First ready: 0.66s</text>
-  <text class="metrics-row" x="34" y="1230">Archil: 100 sandboxes | Wall clock: 2.70s | First ready: 0.87s</text>
-  <text class="metrics-row" x="34" y="1250">Upstash: 100 sandboxes | Wall clock: 6.96s | First ready: 0.39s</text>
-  <text class="metrics-row" x="34" y="1270">Codesandbox: 100 sandboxes | Wall clock: 10.87s | First ready: 4.49s</text>
-  <text class="metrics-row" x="34" y="1290">Declaw: 100 sandboxes | Wall clock: 10.28s | First ready: 7.13s</text>
-  <text class="metrics-row" x="34" y="1310">Cloud-run: 100 sandboxes | Wall clock: 15.53s | First ready: 11.88s</text>
-  <text class="metrics-row" x="34" y="1330">Cloudflare: 100 sandboxes | Wall clock: 0.23s | First ready: 0.00s</text>
-  <text class="metrics-row" x="34" y="1350">Hopx: 100 sandboxes | Wall clock: 47.93s | First ready: 2.63s</text>
+  <text class="metrics-label" x="24" y="594">BURST METRICS</text>
+  <text class="metrics-row" x="34" y="614">Isorun: 100 sandboxes | Wall clock: 0.12s | First ready: 0.06s</text>
+  <text class="metrics-row" x="34" y="634">Northflank: 100 sandboxes | Wall clock: 0.44s | First ready: 0.19s</text>
+  <text class="metrics-row" x="34" y="654">Beam: 100 sandboxes | Wall clock: 1.57s | First ready: 0.27s</text>
+  <text class="metrics-row" x="34" y="674">Daytona: 100 sandboxes | Wall clock: 1.67s | First ready: 0.33s</text>
+  <text class="metrics-row" x="34" y="694">Runloop: 100 sandboxes | Wall clock: 1.77s | First ready: 0.84s</text>
+  <text class="metrics-row" x="34" y="714">Tensorlake: 100 sandboxes | Wall clock: 2.23s | First ready: 1.11s</text>
+  <text class="metrics-row" x="34" y="734">Archil: 100 sandboxes | Wall clock: 2.64s | First ready: 0.96s</text>
+  <text class="metrics-row" x="34" y="754">Declaw: 100 sandboxes | Wall clock: 10.39s | First ready: 7.14s</text>
+  <text class="metrics-row" x="34" y="774">Cloud-run: 100 sandboxes | Wall clock: 0.14s | First ready: 0.00s</text>
 
   <!-- Timestamp -->
-  <text class="timestamp" x="1176" y="1416" text-anchor="end">Last updated: Jul 6, 2026, 02:16 PM UTC</text>
+  <text class="timestamp" x="1176" y="840" text-anchor="end">Last updated: Jul 6, 2026, 05:38 PM UTC</text>
 
   <!-- Footnote -->
-  <text class="timestamp" x="24" y="1430">Burst mode: 100 sandboxes launched simultaneously</text>
+  <text class="timestamp" x="24" y="854">Burst mode: 100 sandboxes launched simultaneously</text>
 
 </svg>
