@@ -13,6 +13,8 @@ export interface ProviderConfig {
   sandboxOptions?: Record<string, any>;
   /** Timeout for sandbox.destroy() in ms (default: 15000) */
   destroyTimeoutMs?: number;
+  /** Option to skip identity check command execution */
+  skipIdentityCheck?: boolean;
 }
 
 export interface TimingResult {

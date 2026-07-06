@@ -38,6 +38,7 @@ export async function runBenchmark(config: ProviderConfig): Promise<BenchmarkRes
         sandboxOptions,
         destroyTimeoutMs,
         reuseDetector,
+        config.skipIdentityCheck,
       );
       results.push(iterationResult);
       console.log(`    TTI: ${(iterationResult.ttiMs / 1000).toFixed(2)}s`);
@@ -109,6 +110,7 @@ export async function runIteration(
   sandboxOptions?: Record<string, any>,
   destroyTimeoutMs: number = 15_000,
   reuseDetector?: ReuseDetector,
+  skipIdentityCheck?: boolean,
 ): Promise<TimingResult> {
   let sandbox: any = null;
 
@@ -151,31 +153,35 @@ export async function runIteration(
       `printf '%s' '${probeToken}' > ${markerB}`,
     ].join('; ');
 
-    const identityResult = await withTimeout(
-      sandbox.runCommand(identityProbeCommand),
-      30_000,
-      'Sandbox identity check timed out'
-    ) as { exitCode: number; stdout?: string; stderr?: string };
+    let identity: Record<string, string> = {};
 
-    if (identityResult.exitCode !== 0) {
-      throw new Error(`Sandbox identity check failed with exit code ${identityResult.exitCode}: ${identityResult.stderr || 'Unknown error'}`);
-    }
+    if (!skipIdentityCheck) {
+      const identityResult = await withTimeout(
+        sandbox.runCommand(identityProbeCommand),
+        30_000,
+        'Sandbox identity check timed out'
+      ) as { exitCode: number; stdout?: string; stderr?: string };
 
-    const identity = parseKeyValueOutput(identityResult.stdout || '');
-
-    if (reuseDetector) {
-      if (identity.marker_path) {
-        throw new Error(`Sandbox/container reuse detected: persistent marker at ${identity.marker_path}`);
+      if (identityResult.exitCode !== 0) {
+        throw new Error(`Sandbox identity check failed with exit code ${identityResult.exitCode}: ${identityResult.stderr || 'Unknown error'}`);
       }
 
-      const strongMatches = countStrongSignalMatches(identity, reuseDetector);
-      if (strongMatches >= 3) {
-        if (process.env.BENCH_REUSE_DEBUG === '1') {
-          console.warn(`    [reuse-check] Sandbox/container reuse suspected: ${strongMatches} strong runtime signals repeated`);
+      identity = parseKeyValueOutput(identityResult.stdout || '');
+
+      if (reuseDetector) {
+        if (identity.marker_path) {
+          throw new Error(`Sandbox/container reuse detected: persistent marker at ${identity.marker_path}`);
         }
-      }
 
-      rememberSignals(identity, reuseDetector);
+        const strongMatches = countStrongSignalMatches(identity, reuseDetector);
+        if (strongMatches >= 3) {
+          if (process.env.BENCH_REUSE_DEBUG === '1') {
+            console.warn(`    [reuse-check] Sandbox/container reuse suspected: ${strongMatches} strong runtime signals repeated`);
+          }
+        }
+
+        rememberSignals(identity, reuseDetector);
+      }
     }
 
     const result = await withTimeout(

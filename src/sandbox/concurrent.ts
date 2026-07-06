@@ -37,7 +37,7 @@ export async function runConcurrentBenchmark(config: ConcurrentConfig): Promise<
 
   // Fire all sandbox creations simultaneously — no awaiting between launches
   const promises = Array.from({ length: concurrency }, (_, i) =>
-    runIteration(compute, timeout, sandboxOptions, destroyTimeoutMs, reuseDetector)
+    runIteration(compute, timeout, sandboxOptions, destroyTimeoutMs, reuseDetector, config.skipIdentityCheck)
       .then(result => {
         console.log(`  Sandbox ${i + 1}/${concurrency}: TTI ${(result.ttiMs / 1000).toFixed(2)}s`);
         return result;

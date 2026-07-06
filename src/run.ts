@@ -50,6 +50,7 @@ const storageConcurrency = parseInt(getArgValue(args, '--storage-concurrency') |
 const staggerDelay = parseInt(getArgValue(args, '--stagger-delay') || '200', 10);
 const fileSizeArg = getArgValue(args, '--file-size') || '10MB';
 const datasetArg = getArgValue(args, '--dataset') || 'small';
+const skipIdentityCheck = args.includes('--skip-identity-check');
 
 function getArgValue(args: string[], flag: string): string | undefined {
   const idx = args.indexOf(flag);
@@ -529,9 +530,9 @@ async function main() {
   console.log(`Date: ${new Date().toISOString()}\n`);
 
   // Filter sandbox providers
-  const toRun = providerFilter
+  const toRun = (providerFilter
     ? providers.filter(p => p.name === providerFilter)
-    : providers;
+    : providers).map(p => ({ ...p, skipIdentityCheck }));
 
   if (toRun.length === 0) {
     console.error(`Unknown provider: ${providerFilter}`);

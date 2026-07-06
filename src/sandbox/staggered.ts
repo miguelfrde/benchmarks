@@ -43,7 +43,7 @@ export async function runStaggeredBenchmark(config: StaggeredConfig): Promise<St
   for (let i = 0; i < concurrency; i++) {
     const launchedAt = performance.now() - wallStart;
 
-    const p = runIteration(compute, timeout, sandboxOptions, destroyTimeoutMs, reuseDetector)
+    const p = runIteration(compute, timeout, sandboxOptions, destroyTimeoutMs, reuseDetector, config.skipIdentityCheck)
       .then(result => {
         const readyAt = performance.now() - wallStart;
         rampProfile.push({ launchedAt, readyAt, ttiMs: result.ttiMs });
